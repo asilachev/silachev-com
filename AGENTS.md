@@ -14,10 +14,10 @@ projects. The design is the frames "02 — Shelf" and "02 — Shelf · Phone (39
 | Path | Contains |
 | --- | --- |
 | `site/index.html` | The page: the name, the intro, the shelf (one list item per project: its icon and name in one link, then a line about it) and the contact line |
-| `site/styles.css` | Type, colors and layout. Each size is the phone frame's at 390 px and the desktop frame's at 1440 px, linear in between. The shelf has two columns, and four from 1150 px |
+| `site/styles.css` | Type, colors and layout. Each size is the phone frame's at 390 px and the desktop frame's at 1440 px, linear in between. The shelf has two columns, three from 760 px, and all five in a row from 1360 px, where "Board Generator" first fits on one line |
 | `site/fonts/` | Source Serif 4, Latin subset, under the OFL (`LICENSE-source-serif-4.md`) |
 | `site/email.js` | The page's only script: it gives the "Email me" link its `mailto:` address when someone points at, focuses or taps it |
-| `site/icons/` | Each project's own icon, copied from its repository, and Valur's gradient mark (`valur.svg`, traced from the owner's image). Use the full icon, not the favicon: the shelf shows them at 72–88 px, where a favicon's simplifications show. When an icon file changes, bump its `?v=` in `index.html`, or browsers that have the old file keep showing it |
+| `site/icons/` | Each project's own icon, copied from its repository, and Valur's gradient mark (`valur.svg`, traced from the owner's image). `bosun.svg` is put together from sail-automa's `helm.svg` and `sea-contours.svg`, the way its `scripts/gen-icons.mjs` draws the home-screen icon. Use the full icon, not the favicon: the shelf shows them at 72–88 px, where a favicon's simplifications show. When an icon file changes, bump its `?v=` in `index.html`, or browsers that have the old file keep showing it |
 | `.github/workflows/pages.yml` | Deploys `site/` to GitHub Pages on a push to `master` |
 | `.githooks/commit-msg` | Checks commit messages (see Commits) |
 

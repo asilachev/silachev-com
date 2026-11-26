@@ -27,7 +27,7 @@
   --contact: clamp(19px, 17.8857px + 0.2858vw, 22px);
   --icon: clamp(72px, 66.0571px + 1.5239vw, 88px);
   --card: clamp(156px, 145.6px + 2.6667vw, 184px);
-  --gap: clamp(30px, 20.3429px + 2.4762vw, 56px);
+  --gap: 30px;
   --after-name: clamp(8px, 7.2571px + 0.1905vw, 10px);
   --after-intro: clamp(44px, 33.6px + 2.6667vw, 72px);
   --after-shelf: clamp(48px, 36.1143px + 3.0477vw, 80px);
@@ -123,7 +123,7 @@ a:focus-visible {
   vertical-align: -0.1em;
 }
 
-/* The shelf: two columns, and four once they fit */
+/* The shelf: two columns on phones, three on tablets, and all five in a row once their names fit */
 
 .shelf {
   display: grid;
@@ -134,9 +134,15 @@ a:focus-visible {
   list-style: none;
 }
 
-@media (min-width: 1150px) {
+@media (min-width: 760px) {
   .shelf {
-    grid-template-columns: repeat(4, minmax(0, var(--card)));
+    grid-template-columns: repeat(3, minmax(0, var(--card)));
+  }
+}
+
+@media (min-width: 1360px) {
+  .shelf {
+    grid-template-columns: repeat(5, minmax(0, var(--card)));
   }
 }
 
